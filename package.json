@@ -1,0 +1,6 @@
+{
+  "name": "form-training-app",
+  "private": true,
+  "scripts": { "dev": "wrangler dev", "deploy": "wrangler deploy" },
+  "devDependencies": { "wrangler": "^4" }
+}
